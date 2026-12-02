@@ -95,7 +95,7 @@ Bu kanalın imza üslubu. Qayda sadədir:
 
 ### SƏHNƏ 9 — FİNAL (0:54–1:00) · REAL + kağız detal
 **Vizual:** Murad son kağız jetonu əzib zibil qutusuna atır. Kamera pəncərədən çölə çıxır və gün doğur.
-**Kinetik:** «ƏN BÖYÜK UDUŞ» qızılı yazılır, sonra yaşıl-ağa çevrilir: «DAYANDIĞIN GÜNDÜR». Sonda «1 DƏQİQƏ» loqosu kağız kimi qatlanıb açılır.
+**Kinetik:** «ƏN BÖYÜK UDUŞ» qızılı yazılır, sonra yaşıl-ağa çevrilir: «DAYANDIĞIN GÜNDÜR». Video son replika ilə bitir. Loqo bu videoda yoxdur, montajda ayrıca əlavə olunacaq.
 
 > **NƏRMİN:** Ən böyük uduş, dayandığın gündür.
 > **MURAD:** Bu gün birinci gündür.
