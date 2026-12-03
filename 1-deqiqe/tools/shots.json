@@ -1,0 +1,21 @@
+{
+ "cin": [
+  ["c01","Shanghai skyline night"],["c02","Tiananmen Square Beijing"],["c03","Shanghai crowd people street"],
+  ["c04","Zhangjiajie mountains"],["c05","Guilin Li River karst"],["c06","Great Wall of China Mutianyu"],
+  ["c07","Great Wall of China Jinshanling"],["c08","Chinese paper making"],["c09","Chinese fireworks"],
+  ["c10","Shanghai port container"],["c11","CRH high speed train China"],["c12","Chinese market Yunnan"],
+  ["c13","Chinese New Year lanterns"],["c14","Spring Festival railway station crowd"]
+ ],
+ "rus": [
+  ["r01","Red Square Moscow Saint Basil"],["r02","Siberia taiga aerial"],["r03","Moscow night city"],
+  ["r04","Kamchatka volcano"],["r05","Moscow Metro station"],["r06","Trans-Siberian Railway train winter"],
+  ["r07","Lake Baikal ice"],["r08","Oymyakon"],["r09","Yakutsk winter frost"],
+  ["r10","Soyuz rocket launch Baikonur"],["r11","Bolshoi Theatre ballet"],["r12","Russian winter forest sunset"]
+ ],
+ "yil": [
+  ["n01","New Year fireworks"],["n02","Ishtar Gate Babylon"],["n03","cuneiform tablet"],
+  ["n04","Novruz Azerbaijan"],["n05","Roman Forum"],["n06","Colosseum Rome"],["n07","Janus coin"],
+  ["n08","Pope Gregory XIII calendar"],["n09","Saint Petersburg winter"],["n10","Peter the Great portrait"],
+  ["n11","firecrackers China"],["n12","Kiribati island"],["n13","sunrise ocean Pacific"]
+ ]
+}
